@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Consulta API GraphQL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lista de Usuários (API GraphQL)</h1>
+  <button onclick="carregarUsuarios()">Carregar Usuários</button>
+
+  <table id="tabelaUsuarios" style="display:none;">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Email</th>
+        <th>Cidade</th>
+      </tr>
+    </thead>
+    <tbody id="corpoTabela"></tbody>
+  </table>
+
+  <!-- Paginador -->
+  <div id="paginador" style="display:none;">
+    <button id="prevBtn">⏮️ Anterior</button>
+    <span id="paginaAtual">1</span>
+    <button id="nextBtn">Próximo ⏭️</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
